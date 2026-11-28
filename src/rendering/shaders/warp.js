@@ -158,7 +158,9 @@ export default class WarpShader {
       fragShaderText = "ret = texture(sampler_main, uv).rgb * decay;";
       fragShaderHeaderText = "";
     } else {
-      const shaderParts = ShaderUtils.getShaderParts(shaderText);
+      const shaderParts = ShaderUtils.getShaderParts(
+        ShaderUtils.applyHLSLMath(shaderText)
+      );
       fragShaderHeaderText = shaderParts[0];
       fragShaderText = shaderParts[1];
     }
@@ -200,8 +202,8 @@ export default class WarpShader {
       #version 300 es
       precision ${this.floatPrecision} float;
       precision highp int;
-      precision mediump sampler2D;
-      precision mediump sampler3D;
+      precision highp sampler2D;
+      precision highp sampler3D;
 
       in vec2 uv;
       in vec2 uv_orig;

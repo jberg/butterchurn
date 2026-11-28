@@ -73,7 +73,7 @@ export default class CustomWaveform {
       #version 300 es
       precision ${this.floatPrecision} float;
       precision highp int;
-      precision mediump sampler2D;
+      precision highp sampler2D;
       in vec4 vColor;
       out vec4 fragColor;
       void main(void) {
