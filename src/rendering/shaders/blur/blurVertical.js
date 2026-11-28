@@ -47,7 +47,7 @@ export default class BlurVertical {
       `#version 300 es
        precision ${this.floatPrecision} float;
        precision highp int;
-       precision mediump sampler2D;
+       precision highp sampler2D;
 
        in vec2 uv;
        out vec4 fragColor;

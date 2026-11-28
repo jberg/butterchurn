@@ -181,7 +181,7 @@ export default class TitleText {
       `#version 300 es
        precision ${this.floatPrecision} float;
        precision highp int;
-       precision mediump sampler2D;
+       precision highp sampler2D;
 
        in vec2 uv_orig;
        in vec2 uv;

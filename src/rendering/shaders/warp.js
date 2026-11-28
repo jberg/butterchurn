@@ -202,8 +202,8 @@ export default class WarpShader {
       #version 300 es
       precision ${this.floatPrecision} float;
       precision highp int;
-      precision mediump sampler2D;
-      precision mediump sampler3D;
+      precision highp sampler2D;
+      precision highp sampler3D;
 
       in vec2 uv;
       in vec2 uv_orig;

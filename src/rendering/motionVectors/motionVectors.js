@@ -49,7 +49,7 @@ export default class MotionVectors {
       #version 300 es
       precision ${this.floatPrecision} float;
       precision highp int;
-      precision mediump sampler2D;
+      precision highp sampler2D;
       out vec4 fragColor;
       uniform vec4 u_color;
       void main(void) {

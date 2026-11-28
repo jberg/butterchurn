@@ -223,8 +223,8 @@ export default class CompShader {
       #version 300 es
       precision ${this.floatPrecision} float;
       precision highp int;
-      precision mediump sampler2D;
-      precision mediump sampler3D;
+      precision highp sampler2D;
+      precision highp sampler3D;
 
       vec3 lum(vec3 v){
           return vec3(dot(v, vec3(0.32,0.49,0.29)));
