@@ -158,7 +158,9 @@ export default class WarpShader {
       fragShaderText = "ret = texture(sampler_main, uv).rgb * decay;";
       fragShaderHeaderText = "";
     } else {
-      const shaderParts = ShaderUtils.getShaderParts(shaderText);
+      const shaderParts = ShaderUtils.getShaderParts(
+        ShaderUtils.applyHLSLMath(shaderText)
+      );
       fragShaderHeaderText = shaderParts[0];
       fragShaderText = shaderParts[1];
     }
